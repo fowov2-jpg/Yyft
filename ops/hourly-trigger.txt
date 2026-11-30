@@ -1,2 +1,2 @@
-Fallback verification trigger: 2026-11-29T06:16:22Z
-Reason: candidates.json expired at 2026-11-29T05:50:29Z; latest visible workflow #385 completed successfully; no active runs visible in public history.
+Fallback verification trigger: 2026-11-30T03:12:30Z
+Reason: candidates.json expired at 2026-11-30T01:21:41Z; latest visible workflow #392 completed successfully; no active runs visible in public history.

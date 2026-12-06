@@ -1,2 +1,2 @@
-Fallback verification trigger: 2026-12-06T00:19:31Z
+Fallback verification trigger: 2026-12-06T05:20:36Z
 Reason: candidates.json is expired and publication is older than 70 minutes; no workflow run is in progress; previous fallback trigger was more than one hour ago.
